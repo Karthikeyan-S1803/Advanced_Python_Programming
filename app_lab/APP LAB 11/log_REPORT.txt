@@ -1,0 +1,25 @@
+APPLICATION LOG ANALYSIS REPORT
+========================================
+
+Total valid entries: 20
+Invalid entries: 1
+
+LOG LEVEL SUMMARY
+----------------------------------------
+INFO: 9
+WARNING: 3
+ERROR: 3
+CRITICAL: 1
+DEBUG: 4
+
+ERROR & CRITICAL MESSAGES
+----------------------------------------
+2026-10-29 08:08:10 ERROR Failed to process user request
+2026-10-29 08:15:00 ERROR Database connection lost
+2026-10-29 08:17:45 CRITICAL Database service unavailable
+2026-10-29 08:26:30 ERROR Backup operation failed
+
+TIMESTAMP SUMMARY
+----------------------------------------
+Earliest timestamp: 2026-10-29 08:00:00
+Latest timestamp: 2026-10-29 08:30:00
